@@ -1,3 +1,5 @@
+This repository contains the MATLAB code used to analyze intracranial EEG recordings for the study [“Widespread brain activity increases in frontal lobe seizures with impaired consciousness”](https://www.neurology.org/doi/10.1212/WNL.0000000000213965). The scripts quantify changes in EEG band power around seizure onset and generate the time-course and bar-graph data used to compare seizures with impaired and spared consciousness.  
+
 # EEG seizure analysis
 
 ## 1. Input file names
